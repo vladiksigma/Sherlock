@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="animals">
+        <item>Хитрый лис</item>
+        <item>Веселый песик</item>
+        <item>Кот Васька</item>
+    </string-array>
+
+</resources>

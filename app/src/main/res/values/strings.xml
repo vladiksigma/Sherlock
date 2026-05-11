@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Sherlock</string>
+    <string name="yesBtnY">да, верно, это был %s</string>
+    <string name="yesBtnN">нет, это не %s</string>
+    <string name="noBtnY">верно, это не %s</string>
+    <string name="noBtnN">нет, это был %s</string>
+</resources>
